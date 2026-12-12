@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Вход — BookShelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Вход в BookShelf</h1>
+    <form id="login-form" data-testid="login-form">
+      <label>Email <input id="email" type="email" data-testid="email-input" required /></label>
+      <label>Пароль <input id="password" type="password" data-testid="password-input" required /></label>
+      <p id="error" data-testid="error" hidden></p>
+      <button type="submit" data-testid="login-btn">Войти</button>
+    </form>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>

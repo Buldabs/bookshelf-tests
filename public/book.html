@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Книга — BookShelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="/books.html" data-testid="back-link">← К списку</a>
+  <main>
+    <p id="loading" data-testid="loading">Загрузка…</p>
+    <p id="error" data-testid="error" hidden></p>
+    <article id="content" data-testid="content" hidden>
+      <h1 data-testid="book-title"></h1>
+      <p>Автор: <span data-testid="book-author"></span></p>
+      <p>Год: <span data-testid="book-year"></span></p>
+    </article>
+  </main>
+  <script src="book.js"></script>
+</body>
+</html>

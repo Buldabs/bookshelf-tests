@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Книги — BookShelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Книги</h1>
+    <nav>
+      <a href="/new-book.html" data-testid="add-book-link">+ Добавить книгу</a>
+    </nav>
+  </header>
+  <main>
+    <p id="loading" data-testid="loading">Загрузка…</p>
+    <p id="error" data-testid="error" hidden></p>
+    <p id="empty" data-testid="empty" hidden>Книг пока нет</p>
+    <ul id="list" data-testid="books-list"></ul>
+  </main>
+  <script src="books.js"></script>
+</body>
+</html>

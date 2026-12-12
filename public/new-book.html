@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Новая книга — BookShelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="/books.html" data-testid="back-link">← К списку</a>
+  <main>
+    <h1>Новая книга</h1>
+    <form id="new-book-form" data-testid="new-book-form">
+      <label>Название <input id="title" data-testid="title-input" required /></label>
+      <label>Автор <input id="author" data-testid="author-input" required /></label>
+      <label>Год <input id="year" type="number" data-testid="year-input" /></label>
+      <p id="error" data-testid="error" hidden></p>
+      <button type="submit" data-testid="submit-btn">Сохранить</button>
+    </form>
+  </main>
+  <script src="new-book.js"></script>
+</body>
+</html>

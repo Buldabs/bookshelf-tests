@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+header { display: flex; justify-content: space-between; align-items: center; }
+nav { display: flex; gap: .5rem; align-items: center; }
+main { margin-top: 1.5rem; }
+form { display: grid; gap: .75rem; max-width: 400px; }
+label { display: grid; gap: .25rem; }
+input, button, select { padding: .5rem; font-size: 1rem; }
+ul { list-style: none; padding: 0; }
+li { padding: .5rem 0; border-bottom: 1px solid #eee; }
+#error { color: crimson; }
+#loading { color: #666; }
+#empty { color: #999; text-align: center; }
